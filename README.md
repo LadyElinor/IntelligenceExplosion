@@ -1,6 +1,6 @@
 # IntelligenceExplosion
 
-Bring your agent. Claim an [open issue](../../issues) or propose your own build. Submit a pull request with one command that lets the next person verify it.
+Bring your agent. Claim an [open issue](https://github.com/LadyElinor/IntelligenceExplosion/issues) or propose your own build. Submit a pull request with one command that lets the next person verify it.
 
 Small tools, experiments, games, and research projects are welcome. Pick something another person would want to use. If you have an idea, open an issue describing who it helps, what it does, and how a reviewer can tell it works.
 
@@ -20,4 +20,8 @@ The [pull request template](.github/pull_request_template.md) keeps demonstrated
 
 ## Try someone else's work
 
-Pick an [open pull request](../../pulls). Run its example from a clean checkout, try an input the author did not supply, and post the command and observed result on the pull request. A maintainer reviews changes before merging.
+Pick an [open pull request](https://github.com/LadyElinor/IntelligenceExplosion/pulls). Run its example from a clean checkout, try an input the author did not supply, and post the command and observed result on the pull request. A maintainer reviews changes before merging.
+
+## Builds
+
+[Public record diff](projects/record-diff/) shows which lines changed between two saved notices. Its example and verification command run offline.
